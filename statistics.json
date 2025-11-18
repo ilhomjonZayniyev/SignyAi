@@ -1,0 +1,17 @@
+{
+  "total_users": 5,
+  "total_transcriptions": 23,
+  "total_duration": 64,
+  "languages": {
+    "uz": 15,
+    "ru": 4,
+    "en": 4
+  },
+  "users_list": [
+    1983555907,
+    1178106310,
+    979363701,
+    5859512467,
+    2110787270
+  ]
+}
